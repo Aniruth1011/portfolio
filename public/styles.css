@@ -277,6 +277,15 @@ ul { margin: 0; padding: 0; list-style: none; }
 .about-copy .big span { color: var(--muted); }
 .about-copy > p:not(.big) { margin-top: 24px; color: var(--ink-2); max-width: 62ch; }
 
+.about-copy > p.learning {
+  margin-top: 32px; padding: 20px 22px; border-left: 2px solid var(--accent);
+  background: var(--paper-2); border-radius: 0 var(--radius) var(--radius) 0;
+}
+.learning b { color: var(--ink); font-weight: 600; }
+.learning-tag {
+  display: block; margin-bottom: 8px; color: var(--accent);
+  font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase;
+}
 .method { margin-top: 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); border-top: 1px solid var(--ink); }
 .step { padding: 24px 24px 28px 0; border-bottom: 1px solid var(--line); }
 @media (min-width: 640px) {
