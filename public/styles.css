@@ -454,3 +454,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   .js .reveal { opacity: 1; transform: none; }
   .contact, .site-footer { background: none; color: #000; }
 }
+
+/* Hackathons */
+.hackathons .project.hack { margin-top: 20px; padding-top: 32px; border-top: 1px solid var(--ink); }
+.hack-story { font-size: clamp(18px, 0.6vw + 15px, 21px); line-height: 1.5; color: var(--ink); text-wrap: pretty; }
