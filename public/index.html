@@ -148,7 +148,7 @@
           <p class="kicker">02 — Projects</p>
           <h2 class="section-title" id="work-title">Problems I've taken apart.</h2>
         </div>
-        <p class="section-intro reveal" style="--d:80ms">Seven projects, one after another. Each one starts with the problem, then what I built and what changed.</p>
+        <p class="section-intro reveal" style="--d:80ms">Eight projects, one after another. Each one starts with the problem, then what I built and what changed.</p>
       </div>
 
       <div class="projects">
@@ -156,7 +156,7 @@
         <!-- 1 HeteroServe -->
         <article class="project" id="p-heteroserve">
           <div class="project-side reveal">
-            <p class="project-index"><b>01</b><span>/ 07</span><span class="badge">LLM infra</span></p>
+            <p class="project-index"><b>01</b><span>/ 08</span><span class="badge">LLM infra</span></p>
             <h3 class="project-title">HeteroServe</h3>
             <p class="project-sub">Heterogeneous LLM inference optimization</p>
             <div class="project-links"><a class="link-arrow" href="https://github.com/Aniruth1011/HeteroServe" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#i-out"/></svg></a></div>
@@ -180,10 +180,37 @@
           </div>
         </article>
 
-        <!-- 2 Council -->
+        <!-- 2 Qualcomm hackathon -->
+        <article class="project" id="p-edge">
+          <div class="project-side reveal">
+            <p class="project-index"><b>02</b><span>/ 08</span><span class="badge">Edge AI · 2nd place</span></p>
+            <h3 class="project-title">On-Device Vision on Snapdragon</h3>
+            <p class="project-sub">2nd place, Qualcomm Model-to-Device track · AI Infra Summit Hackathon 2026, Santa Clara · team project</p>
+            <div class="project-links"><a class="link-arrow" href="https://www.linkedin.com/feed/update/urn:li:activity:7507665416387764224/" target="_blank" rel="noopener">LinkedIn post <svg aria-hidden="true"><use href="#i-out"/></svg></a></div>
+          </div>
+          <div class="project-body">
+            <p class="problem reveal">A state-of-the-art vision model is easy to run in the cloud. Running it fully on a laptop's NPU, with no CPU fallback, and making it do something in the physical world, all inside a hackathon, is not.</p>
+            <div class="metrics reveal">
+              <div class="metric"><span class="metric-val">1.71 ms</span><span class="metric-label">inference latency on device</span></div>
+              <div class="metric"><span class="metric-val">188 / 188</span><span class="metric-label">layers on the Hexagon NPU, zero CPU fallback</span></div>
+              <div class="metric"><span class="metric-val">2nd</span><span class="metric-label">place in the Qualcomm track</span></div>
+            </div>
+            <div class="approach reveal">
+              <p class="approach-label">What we built</p>
+              <ul>
+                <li><b>Quantized and deployed a vision model</b> on a Snapdragon X Elite with W8A16 quantization, so every layer ran on the NPU.</li>
+                <li><b>Added local generative AI</b> with Qualcomm GenieX, keeping the whole pipeline on the device.</li>
+                <li><b>Connected it to hardware:</b> an Arduino UNO Q with Modulino LEDs and a buzzer, so model outputs trigger physical responses.</li>
+              </ul>
+            </div>
+            <ul class="stack reveal" aria-label="Stack"><li>Snapdragon X Elite</li><li>Hexagon NPU</li><li>W8A16 quantization</li><li>Qualcomm GenieX</li><li>Arduino UNO Q</li></ul>
+          </div>
+        </article>
+
+        <!-- 3 Council -->
         <article class="project" id="p-council">
           <div class="project-side reveal">
-            <p class="project-index"><b>02</b><span>/ 07</span><span class="badge">LLM routing</span></p>
+            <p class="project-index"><b>03</b><span>/ 08</span><span class="badge">LLM routing</span></p>
             <h3 class="project-title">Task-Aware LLM Council</h3>
             <p class="project-sub">Cost-efficient multi-model routing · team project</p>
             <div class="project-links"><a class="link-arrow" href="https://github.com/Task-Aware-LLM-Council/Task-Aware-LLM-Council" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#i-out"/></svg></a></div>
@@ -207,10 +234,10 @@
           </div>
         </article>
 
-        <!-- 3 BlueSkuPulse -->
+        <!-- 4 BlueSkuPulse -->
         <article class="project" id="p-bluesky">
           <div class="project-side reveal">
-            <p class="project-index"><b>03</b><span>/ 07</span><span class="badge">Data platform</span></p>
+            <p class="project-index"><b>04</b><span>/ 08</span><span class="badge">Data platform</span></p>
             <h3 class="project-title">BlueSkuPulse</h3>
             <p class="project-sub">Real-time social media data platform</p>
             <div class="project-links"><a class="link-arrow" href="https://github.com/Aniruth1011/BlueSkuPulse" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#i-out"/></svg></a></div>
@@ -234,10 +261,10 @@
           </div>
         </article>
 
-        <!-- 4 Agent -->
+        <!-- 5 Agent -->
         <article class="project" id="p-agent">
           <div class="project-side reveal">
-            <p class="project-index"><b>04</b><span>/ 07</span><span class="badge">AI agents</span></p>
+            <p class="project-index"><b>05</b><span>/ 08</span><span class="badge">AI agents</span></p>
             <h3 class="project-title">Hybrid AI Agent Orchestration</h3>
             <p class="project-sub">A privacy-first personal assistant</p>
             <div class="project-links"><a class="link-arrow" href="https://github.com/Aniruth1011/personal-assistant-agent" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#i-out"/></svg></a></div>
@@ -261,10 +288,10 @@
           </div>
         </article>
 
-        <!-- 5 Fraud -->
+        <!-- 6 Fraud -->
         <article class="project" id="p-fraud">
           <div class="project-side reveal">
-            <p class="project-index"><b>05</b><span>/ 07</span><span class="badge">Graph ML</span></p>
+            <p class="project-index"><b>06</b><span>/ 08</span><span class="badge">Graph ML</span></p>
             <h3 class="project-title">Temporal Graph Fraud Detection</h3>
             <p class="project-sub">Fraud scoring and a 30-day early-warning system</p>
             <div class="project-links"><a class="link-arrow" href="https://github.com/Aniruth1011/Fraud_Detection" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#i-out"/></svg></a></div>
@@ -288,10 +315,10 @@
           </div>
         </article>
 
-        <!-- 6 Recsys -->
+        <!-- 7 Recsys -->
         <article class="project" id="p-recsys">
           <div class="project-side reveal">
-            <p class="project-index"><b>06</b><span>/ 07</span><span class="badge">Recommender</span></p>
+            <p class="project-index"><b>07</b><span>/ 08</span><span class="badge">Recommender</span></p>
             <h3 class="project-title">Restaurant Recommendation Service</h3>
             <p class="project-sub">Personal and group recommendations</p>
             <div class="project-links"><a class="link-arrow" href="https://github.com/Aniruth1011/Restaurent_Recommender" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#i-out"/></svg></a></div>
@@ -315,10 +342,10 @@
           </div>
         </article>
 
-        <!-- 7 PreReqGraph -->
+        <!-- 8 PreReqGraph -->
         <article class="project" id="p-prereq">
           <div class="project-side reveal">
-            <p class="project-index"><b>07</b><span>/ 07</span><span class="badge">Graph ML · search</span></p>
+            <p class="project-index"><b>08</b><span>/ 08</span><span class="badge">Graph ML · search</span></p>
             <h3 class="project-title">PreReqGraph</h3>
             <p class="project-sub">Prerequisite curriculum discovery over citation graphs</p>
             <div class="project-links"><a class="link-arrow" href="https://github.com/Aniruth1011/PreReqGraph" target="_blank" rel="noopener">GitHub <svg aria-hidden="true"><use href="#i-out"/></svg></a></div>
@@ -487,6 +514,7 @@
           <ul class="awards">
             <li>Academic Excellence Award, Shiv Nadar University (2021–2025)</li>
             <li>Merit Scholarship, Shiv Nadar University Chennai (2022)</li>
+            <li>2nd Place, Qualcomm Model-to-Device track, AI Infra Summit Hackathon (2026)</li>
           </ul>
         </div>
       </div>
